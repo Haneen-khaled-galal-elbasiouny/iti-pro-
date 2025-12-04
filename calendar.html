@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAR - Events Calendar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">SAR</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="booking.html">Book Event</a></li>
+            <li><a href="materials.html">Event Materials</a></li>
+            <li><a href="calendar.html" class="active">Calendar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="content-section calendar-section">
+    <h2>Events Calendar</h2>
+    <p>All scheduled events are displayed in the calendar below.</p>
+
+    <div class="calendar-container">
+        <div class="calendar-header">
+            <button id="prevMonth" class="btn small">◀</button>
+            <h3 id="monthYear"></h3>
+            <button id="nextMonth" class="btn small">▶</button>
+        </div>
+
+        <table class="calendar-table">
+            <thead>
+                <tr>
+                    <th>Sun</th>
+                    <th>Mon</th>
+                    <th>Tue</th>
+                    <th>Wed</th>
+                    <th>Thu</th>
+                    <th>Fri</th>
+                    <th>Sat</th>
+                </tr>
+            </thead>
+            <tbody id="calendarBody"></tbody>
+        </table>
+    </div>
+</section>
+
+<script src="js/calendar.js"></script>
+
+<footer>
+    <p>© 2025 New Mansoura University — Student Activities Repository</p>
+</footer>
+
+</body>
+</html>

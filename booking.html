@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAR - Book Event</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">SAR</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="booking.html" class="active">Book Event</a></li>
+            <li><a href="materials.html">Event Materials</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="content-section booking-section">
+    <h2>Book an Event / Activity</h2>
+    <p>Please fill in the required details below.</p>
+
+    <form id="bookingForm" class="form-box">
+
+        <label>Event Name</label>
+        <input type="text" id="eventName" placeholder="Sports Day, Workshop, Seminar..." required>
+
+        <label>Event Type</label>
+        <input type="text" id="eventType" placeholder="Sports / Academic / Social..." required>
+
+        <label>Location</label>
+        <input type="text" id="eventLocation" placeholder="Hall 3, Stadium, Lab 2..." required>
+
+        <label>Date</label>
+        <input type="date" id="eventDate" required>
+
+        <label>Time</label>
+        <input type="time" id="eventTime" required>
+
+        <label>Audience</label>
+        <input type="text" id="eventAudience" placeholder="Students / Staff / Public..." required>
+
+        <label>Materials (Optional - URLs)</label>
+        <textarea id="eventMaterials" placeholder="Enter material links separated by commas"></textarea>
+
+        <button type="submit" class="btn">Submit Booking</button>
+
+        <p id="bookingMsg" class="success-msg"></p>
+    </form>
+</section>
+
+<script src="js/booking.js"></script>
+
+<footer>
+    <p>© 2025 New Mansoura University — Student Activities Repository</p>
+</footer>
+
+</body>
+</html>
